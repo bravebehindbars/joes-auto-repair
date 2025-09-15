@@ -1,0 +1,274 @@
+  body{
+    font-family:algerian;
+    background:#170505;
+    margin:0;
+    padding:0;
+    color:darkgoldenrod;
+    border-style:outset;
+  }
+  .name-photo{
+    width:75%;
+    height:70vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid ;
+    border-color: #542532;
+  }
+  a{
+    font-weight:bolder;
+    text-align:center;
+    font-size:2rem;
+  }
+  .navbar{
+    padding:30px;
+    text-align:center;
+  }
+  .nav-btn{
+    background-color:#542532;                       
+    padding:5px 5px 5px;          
+    margin: 25px ;                   
+    border-radius:5px;              
+    text-decoration:none;         
+    color:darkgoldenrod;
+    font-weight: bold;
+    text-shadow:black 5px 5px 5px;
+  }
+  .nav-btn:hover {
+    background-color: #f1c40f; 
+    color: #222; 
+    box-shadow: 0 0 10px #f1c40f; 
+  }
+  .nav-btn2{
+    background-color:#542532;    
+    padding:10px 10px;          
+    margin: 30px;                   
+    border-radius:5px;              
+    text-decoration:none;         
+    text-shadow:black 5px 5px 5px;
+    color:darkgoldenrod;
+  }
+  .container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+    background:#170505;
+    text-align: center;
+  }
+  .hero{
+    text-align:center;
+    font-size:5rem;
+    border-style: solid;
+    border-color: #542532;
+    text-shadow:#542532 15px 15px 15px;
+  }
+  .info{
+    text-align: center;
+    font-size: 2rem;
+  }
+  .large{
+    text-shadow:#542532 15px 15px 15px;
+    border-bottom: solid;
+    border-color:#542532;
+    font-size: 4rem;
+    font-weight: bolder;
+  }
+  .services{
+    padding:50px;
+  }
+  .services li{
+    background:#542532;
+    margin:10px 0;
+    padding:10px;
+    border-left:#3d1a23 10px solid;
+    text-align:center;
+    font-size:2rem;
+    list-style-type:none;
+    text-shadow:black 10px 10px 10px;
+  }
+  .bottom{
+    max-width:1000px;
+    margin:auto;
+    background:#170505;
+    text-align: center;
+    border-style: solid ;
+    border-color:#542532 ;
+  }
+  .section{
+    border-style:solid;
+    padding:5px;
+    max-width:1000px;
+    margin:auto;
+    border-color:#542532 ;
+    background:#170505;
+    text-align: center;
+  }
+  .inquiry{
+    color:blue;
+    font-size: 2rem;
+  }
+  .inquiry:hover{
+    color:red;
+  }
+  .wreck-photo{
+    width:65%;
+    height:70vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid ;
+    border-color: #542532;
+  }
+  .challenger-photo{
+    width:65%;
+    height:40vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid ;
+    border-color: #542532;
+  }
+  .satisfaction-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .damage-photo{
+    width:96%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid ;
+    border-color: #542532;
+  }
+  .repair-photo{
+    width:96%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid ;
+    border-color: #542532;
+  }
+  .glass-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .pjob-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .polish-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .undercoat-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .ase-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid;
+    border-color: #542532;
+  }
+  .tools-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid;
+    border-color: #542532;
+  }
+  .routine-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    border-style: solid;
+    border-color: #542532;
+  }
+  .brakes-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .electrical-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .obd2-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .oilchange{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .ac-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .frontend-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .suspension-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+  .trans-photo{
+    width:90%;
+    height:60vh;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+  }
+
+
+
+
+
+
+
+

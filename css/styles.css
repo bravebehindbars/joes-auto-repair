@@ -1,0 +1,109 @@
+  body{
+    font-family:algerian;
+    background:#170505;
+    margin:0;
+    padding:0;
+    color:darkgoldenrod;
+    border-style:outset;
+  }
+  a{
+    font-weight:bolder;
+    text-align:center;
+    font-size:2rem;
+  }
+  .navbar{
+    padding:0px;
+    text-align:center;
+  }
+  .nav-btn{
+    background-color:#542532;                       
+    padding:5px 5px 5px;          
+    margin: 25px ;                   
+    border-radius:5px;              
+    text-decoration:none;         
+    color:darkgoldenrod;
+    font-weight: bold;
+    text-shadow:black 5px 5px 5px;
+  }
+  .nav-btn:hover {
+    background-color: #f1c40f; 
+    color: #222; 
+    box-shadow: 0 0 10px white; 
+  }
+  .nav-btn2{
+    background-color:#542532;    
+    padding:10px 10px;          
+    margin: 30px;                   
+    border-radius:5px;              
+    text-decoration:none;         
+    text-shadow:black 5px 5px 5px;
+    color:darkgoldenrod;
+  }
+  .container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+    background:#170505;
+    text-align: center;
+  }
+  .hero{
+    text-align:center;
+    font-size:5rem;
+    border-style: solid;
+    border-color: #542532;
+    text-shadow:#542532 15px 15px 15px;
+  }
+  .info{
+    text-align: center;
+    font-size: 2rem;
+  }
+  .large{
+    text-shadow:#542532 15px 15px 15px;
+    border-bottom: solid;
+    border-color:#542532;
+    font-size: 4rem;
+  }
+  .services{
+    padding:50px;
+  }
+  .services li{
+    background:#542532;
+    margin:10px 0;
+    padding:10px;
+    border-left:#3d1a23 10px solid;
+    text-align:center;
+    font-size:2rem;
+    list-style-type:none;
+    text-shadow:black 10px 10px 10px;
+  }
+  .bottom{
+    max-width:1000px;
+    margin:auto;
+    background:#170505;
+    text-align: center;
+    border-style: solid ;
+    border-color:#542532 ;
+  }
+  .photo{
+    border-style:solid;
+    padding:5px;
+    max-width:1000px;
+    margin:auto;
+    border-color:#542532 ;
+    background:#170505;
+    text-align: center;
+  }
+  .inquiry{
+    color:blue;
+    font-size: 2rem;
+  }
+  .inquiry:hover{
+    color:red;
+  }
+
+
+
+
+
+
+
